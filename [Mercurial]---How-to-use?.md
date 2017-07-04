@@ -20,6 +20,8 @@ Mercurial was available on many environment as Windows, Unix and Mac.. And most 
     $ hg add (new files)
     $ hg commit -m 'My changes'
     $ hg push
+## Clone from a branch
+    $ hg clone http://your/repo -r branchname
 ## Create a project and commit
     $ hg init (project-directory)
     $ cd (project-directory)
