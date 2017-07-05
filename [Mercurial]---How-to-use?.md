@@ -43,5 +43,15 @@ When you're working on a team, your workflow is going to look a lot like this:
 - `hg merge` to merge them into yours test! to make sure the merge didn’t screw anything up
 - `hg commit` (the merge)
 - `hg push`
+# Resolve conflicts
+Use
+
+    hg resolve -t internal:other --all
+
+to accept `theirs` and
+
+    hg resolve -t internal:local --all
+
+to accept `yours`
 # More detail of Mercurial
 Ref: https://book.mercurial-scm.org/read/
