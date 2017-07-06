@@ -63,4 +63,6 @@ where `${1}` is the number of the revision or the name of the branch. These two 
 This is useful if you need to add a hot fix to a release branch, but need to build from default (until we get our CI tools right and able to build from branches and later do away with release branches as well).
 
 # More detail of Mercurial
-Ref: https://book.mercurial-scm.org/read/
+Ref: 
+- https://book.mercurial-scm.org/read/
+- Mercurial notes and tips: http://idratherbewriting.com/jekylldoctheme-separate-outputs/mydoc/mydoc_mercurial_collaboration.html
